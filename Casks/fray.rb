@@ -1,6 +1,6 @@
 cask "fray" do
   version "1.0.0"
-  sha256 "b7ba0e98a915d1a1d0024f34d89ac602a40df2449f225d84967bca151eb2bafa"
+  sha256 "9db866e0cf2771020f7f0a3dd1013a285a14ed0368c8cabe9d173da38af408eb"
 
   url "https://github.com/coolcoder2211/fray/releases/download/v#{version}/Fray-#{version}-arm64.dmg"
   name "Fray"
